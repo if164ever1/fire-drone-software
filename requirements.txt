@@ -1,5 +1,14 @@
-# Fire Drone Software Lab
-# Current minimal Python dependency baseline.
-# Add new packages only after they are installed and verified inside .venv.
-
-packaging==26.2
+pymavlink
+MAVProxy
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+numpy
+opencv-python-headless
+pytest
+pytest-asyncio
+ruff
+black
+python-dotenv
+pyyaml
