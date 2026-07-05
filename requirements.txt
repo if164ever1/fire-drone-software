@@ -1,0 +1,5 @@
+# Fire Drone Software Lab
+# Current minimal Python dependency baseline.
+# Add new packages only after they are installed and verified inside .venv.
+
+packaging==26.2
